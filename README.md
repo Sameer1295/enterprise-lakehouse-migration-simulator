@@ -6,6 +6,8 @@ This project simulates a real-world enterprise migration from legacy ETL pipelin
 
 It is inspired by production-style data engineering environments where existing legacy jobs are modernized into scalable Spark pipelines with parameterized execution, data quality checks, audit logging, reject handling, and incremental processing patterns.
 
+<img width="856" height="449" alt="image" src="https://github.com/user-attachments/assets/d404f809-aa70-4b30-859d-662bf575e648" />
+
 ---
 
 ## Business Problem
